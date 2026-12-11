@@ -1,0 +1,26 @@
+[project]
+name = "f1slam"
+version = "0.1.0"
+description = "Lap position and path of onboard racing clips from video and engine sound"
+requires-python = ">=3.11,<3.12"
+dependencies = [
+    "av>=14.0.0",
+    "huggingface-hub>=0.30.0",
+    "numpy>=2.0.0",
+    "opencv-python>=4.10.0",
+    "pandas>=2.2.0",
+    "pyarrow>=17.0.0",
+    "timm>=1.0.12",
+    "torch>=2.5.0",
+]
+
+[dependency-groups]
+dev = [
+    "ipykernel>=6.29.0",
+    "jupyter>=1.1.1",
+    "kaggle>=1.6.0",
+    "pytest>=8.0.0",
+]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
